@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "@heroui/styles"; 
+
+
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.theme_button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 2rem;
+}
+
+.home_button{
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 2rem;
+    margin-top: 1.5rem;
+}
